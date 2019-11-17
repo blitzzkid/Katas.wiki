@@ -1,13 +1,17 @@
 # Setup for Test Driven Development
-## 1. Create directory
+## 1. Create folder and files
 ```
 mkdir katas
 touch katas/problem.js
 touch katas/problem.test.js
 touch katas/README.md
 ```
+## 2. Install npm
+```
+npm init
+```
 
-## 2. Install jest as a devDependency
+## 3. Install jest as a devDependency
 https://jestjs.io/docs/en/getting-started
 ```
 npm install --save-dev jest
@@ -20,22 +24,34 @@ Add the following section to your package.json:
   }
 }
 ```
-## 3. Add watchAll as a script
+## 4. Add watchAll as a script
 ```
 "scripts": {
     "test": "jest",
     "test:watch": "jest --watchAll"
   },
 ```
-## 4. Install es-lint
+## 5. Install es-lint
 https://eslint.org/docs/user-guide/getting-started
 ```
 npm install eslint --save-dev
 ./node_modules/.bin/eslint --init
 ```
+Your .eslintrc configuration file will also include the line:
+```
+"extends": "eslint:recommended"
+```
 
-## 5. Install es-lint-plugin-jest
+## 6. Install es-lint-plugin-jest
 https://www.npmjs.com/package/eslint-plugin-jest
 ```
 npm i eslint-plugin-jest
+```
+You can also whitelist the environment variables provided by Jest by doing:
+```
+{
+  "env": {
+    "jest/globals": true
+  }
+}
 ```
