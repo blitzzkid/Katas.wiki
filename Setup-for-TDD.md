@@ -8,7 +8,7 @@ touch katas/README.md
 ```
 ## 2. Install npm
 ```
-npm init
+npm init -y
 ```
 
 ## 3. Install jest as a devDependency
