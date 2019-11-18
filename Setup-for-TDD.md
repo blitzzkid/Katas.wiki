@@ -47,7 +47,7 @@ https://www.npmjs.com/package/eslint-plugin-jest
 ```
 npm i eslint-plugin-jest
 ```
-You can also whitelist the environment variables provided by Jest by doing:
+You can also whitelist the environment variables provided by Jest by adding the following to your .eslintrc.json:
 ```
 {
   "env": {
