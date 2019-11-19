@@ -55,3 +55,9 @@ You can also whitelist the environment variables provided by Jest by adding the 
   }
 }
 ```
+Add jest to the plugins section of your `.eslintrc` configuration file. You can omit the eslint-plugin- prefix:
+```
+{
+  "plugins": ["jest"]
+}
+```
