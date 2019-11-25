@@ -45,7 +45,7 @@ Your .eslintrc configuration file will also include the line:
 ## 6. Install es-lint-plugin-jest
 https://www.npmjs.com/package/eslint-plugin-jest
 ```
-npm i eslint-plugin-jest
+npm i eslint-plugin-jest --save-dev
 ```
 You can also whitelist the environment variables provided by Jest by adding the following to your `.eslintrc.json`:
 ```
